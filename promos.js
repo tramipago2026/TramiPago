@@ -15,6 +15,7 @@
     {image:"assets/carousel-v1/promo-antecedentes-penales-v1.webp",alt:"Antecedentes penales con gestión simple, rápida y segura",href:"#/tramite/antecedentes-penales"},
     {image:"assets/carousel-v1/promo-cualquier-tramite-v1.webp",alt:"Consultá por cualquier trámite con acompañamiento de TramiPago",message:"Quiero consultar por cualquier trámite."},
     {image:"assets/carousel-v1/promo-estado-civil-v1.webp",alt:"Certificación de Estado Civil con gestión y seguimiento personalizado",href:"#/tramite/certificacion-estado-civil"},
+    {image:"assets/carousel-v1/promo-informes-comerciales-patrimoniales-v1.webp",alt:"Informes comerciales y patrimoniales",message:"Quiero consultar por informes comerciales y patrimoniales."},
   ];
 
   promos.forEach(item=>{const image=new Image();image.src=item.image;});
